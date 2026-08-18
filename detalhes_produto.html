@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CapCode - Detalhes do Produto</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="menu-principal">
+
+            <div class="logo">
+                <img src="image/logo2.png" alt="Logo CapCode" width="120" height="120">
+            </div>
+
+            <div class="pesquisar">
+                <input type="text" placeholder="Pesquisar">
+                <button>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <ul class="menu-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre_produto.html">Como Funciona</a></li>
+                <li><a href="cupom.html">Cupom</a></li>
+                <li><a href="fale_conosco.html">Contato</a></li>
+            </ul>
+
+            <div class="menu-icons">
+                <a href="favorito.html"><i class="fas fa-heart"></i></a>
+                <a href="carrinho.html"><i class="fas fa-shopping-cart"></i>
+                    <div id="quantidadeCarrinho" class="quantidadeCarrinho">
+                        0
+                    </div>
+                </a>
+            </div>
+
+            <div class="btn-login">
+                <a href="login.html">Logar</a>
+                <a href="cadastro.html">Criar Conta</a>
+            </div>
+
+            
+            <div class="perfil-menu">
+                <a href="perfil.html">
+                    <img src="image/batman.jpg" alt="Foto de perfil">
+                </a>
+            </div>
+
+            <div class="menu-icon">
+                <a href="#" onclick="showsidebar(); return false;">
+                    <img src="image/menu.svg" width="30" alt="Menu">
+                </a>
+            </div>
+
+        </nav>
+
+        <nav class="sidebar">
+
+            <ul>
+
+                <li>
+                    <a href="#" onclick="hidesidebar(); return false;">
+                        <img src="image/close.svg" width="25" alt="Fechar">
+                    </a>
+                </li>
+
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre_produto.html">Como Funciona</a></li>
+                <li><a href="cupom.html">Cupom</a></li>
+                <li><a href="fale_conosco.html">Contato</a></li>
+
+                <li><a href="favorito.html"><i class="fas fa-heart"></i> Favoritos</a></li>
+                <li><a href="carrinho.html"><i class="fas fa-shopping-cart"></i> Carrinho</a></li>
+
+                <li><a href="login.html">Logar</a></li>
+                <li><a href="cadastro.html">Criar Conta</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <section class="produto">
+
+        <img src="image/capacente-azul.png" alt="Capacete Modelo X">
+
+        <div class="produto-info">
+
+            <h2>Capacete Sport Racing</h2>
+
+            <p class="preco">R$ 900</p>
+            <div class="grupo-filtros">
+                <label for="Tamanho">Tamanho</label>
+                <select id="Tamanho">
+                    <option>Todos</option>
+                    <option>50 (XS)</option>
+                    <option>52 (S)</option>
+                    <option>54 (M)</option>
+                    <option>56 (L)</option>
+                    <option>58 (XL)</option>
+                    <option>60 (2XL)</option>
+                    <option>62 (3XL)</option>
+                    <option>64 (4XL)</option>
+                </select>
+            </div>
+
+            <div class="grupo-filtros">
+                <label for="cor">Cor</label>
+                <select id="cor">
+                    <option>Vermelho</option>
+                    <option>Amarelo</option>
+                    <option>Azul</option>
+                    <option>Laranja</option>
+                    <option>Verde</option>
+                    <option>Roxo</option>
+                    <option>Violeta</option>
+                    <option>Preto</option>
+                    <option>Branco</option>
+                    <option>Cinza</option>
+                </select>
+            </div>
+
+            <button class="btn-secundario">COMPRAR</button>
+
+            <button class="btn-secundario">ADICIONAR NA SACOLA</button>
+
+        </div>
+
+    </section>
+
+    <section class="ficha-tecnica">
+
+        <h2>Ficha Técnica</h2>
+
+        <table>
+            <tr>
+                <th>Modelo</th>
+                <td>CapCode X</td>
+            </tr>
+
+            <tr>
+                <th>Marca</th>
+                <td>CapCode</td>
+            </tr>
+
+            <tr>
+                <th>Material</th>
+                <td>Fibra de Carbono</td>
+            </tr>
+
+            <tr>
+                <th>Peso</th>
+                <td>1,45 kg</td>
+            </tr>
+
+            <tr>
+                <th>Tamanhos</th>
+                <td>50 (XS), 52 (S), 54 (M), 56 (L), 58 (XL), 60 (2XL)</td>
+            </tr>
+
+            <tr>
+                <th>Cores</th>
+                <td>Preto, Branco, Azul, Vermelho, Verde</td>
+            </tr>
+
+            <tr>
+                <th>Viseira</th>
+                <td>Policarbonato com proteção UV</td>
+            </tr>
+
+            <tr>
+                <th>Fechamento</th>
+                <td>Engate Micrométrico</td>
+            </tr>
+
+            <tr>
+                <th>Forração</th>
+                <td>Removível e Lavável</td>
+            </tr>
+
+            <tr>
+                <th>Certificação</th>
+                <td>INMETRO</td>
+            </tr>
+
+            <tr>
+                <th>Garantia</th>
+                <td>12 meses</td>
+            </tr>
+
+            <tr>
+                <th>Sensor Inteligente</th>
+                <td>Sim</td>
+            </tr>
+
+            <tr>
+                <th>GPS Integrado</th>
+                <td>Sim</td>
+            </tr>
+
+            <tr>
+                <th>Bluetooth</th>
+                <td>Versão 5.3</td>
+            </tr>
+
+            <tr>
+                <th>Bateria</th>
+                <td>Até 20 horas</td>
+            </tr>
+        </table>
+
+    </section>
+
+    <footer>
+
+        <div class="rodape">
+            <h3>Seja bem-vindo à CaCode</h3>
+            <p>
+                Somos uma loja de capacetes para motociclistas, oferecendo produtos com foco na sua segurança.
+            </p>
+        </div>
+
+        <div class="contato">
+            <h4>Contato</h4>
+            <ul>
+                <li><a href="tel:+5511999999999">(11) 99999-9999</a></li>
+                <li><a href="mailto:contato@cacode.com">contato@cacode.com</a></li>
+            </ul>
+        </div>
+
+        <div class="institucional">
+            <h4>Institucional</h4>
+            <ul>
+                <li><a href="sobre_empressa.html">Sobre a Empresa</a></li>
+                <li><a href="objetivos_empresa.html">Objetivos da Empresa</a></li>
+            </ul>
+        </div>
+
+        <div class="ajuda">
+            <h4>Ajuda</h4>
+            <ul>
+                <li><a href="fale_conosco.html">Fale Conosco</a></li>
+                <li><a href="politica_privacidade.html">Política de Privacidade</a></li>
+                <li><a href="termos_produto.html">Termos do Produto</a></li>
+            </ul>
+        </div>
+
+        <div class="formas-pagamento">
+            <h4>Formas de pagamento</h4>
+
+            <div class="pagamentos">
+                <i class="fa-brands fa-cc-visa"></i>
+                <i class="fa-brands fa-cc-mastercard"></i>
+                <i class="fa-brands fa-cc-amex"></i>
+                <i class="fa-brands fa-cc-diners-club"></i>
+                <i class="fa-brands fa-pix"></i>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="javascript/script.js"></script>
+</body>
+
+</html>

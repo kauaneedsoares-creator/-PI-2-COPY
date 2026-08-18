@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CapCode</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+
+  <style>
+    .botoes-pedido {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+  </style>
+</head>
+
+<body>
+
+  <a href="pagamento.html" class="voltar"> <i class="fa-solid fa-arrow-left"></i> Voltar </a>
+  <section class="Finalizar_Pedido">
+    <h1>Resumo do Pedido</h1>
+    <form>
+      <div class="coluna-resumo">
+        <div class="resumo">
+          <h2>Resumo do Pedido</h2>
+          <table cellpadding="8">
+            <tr>
+              <th>Produto</th>
+              <th>Quantidade</th>
+              <th>Preço</th>
+            </tr>
+            <tr>
+              <td>Capacete azul</td>
+              <td>1</td>
+              <td>R$ 890,90</td>
+            </tr>
+            <tr>
+              <td>Capacete azul verde</td>
+              <td>1</td>
+              <td>R$ 390,90</td>
+            </tr>
+          </table>
+          <p>Subtotal: R$ 1.281,80</p>
+        </div>
+        <div class="total">
+          <p>Desconto: R$ 0,00</p>
+          <p> <strong>Total: R$ 1.281,80</strong> </p>
+        </div>
+        <div class="botoes-pedido"> 
+          <a href="carrinho.html" class="btn-secundario"> Voltar ao Carrinho </a>
+          <div class="btn-secundario"> Confirmar Pedido </div>
+        </div>
+    </form>
+  </section>
+</body>
+
+</html>

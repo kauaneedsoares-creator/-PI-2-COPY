@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>favoritos</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+
+
+<body>
+     <header>
+
+        <nav class="menu-principal">
+
+            <div class="logo">
+                <img src="image/logo2.png" alt="Logo CapCode" width="120" height="120">
+            </div>
+
+            <div class="pesquisar">
+                <input type="text" placeholder="Pesquisar">
+                <button>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <ul class="menu-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre_produto.html">Como Funciona</a></li>
+                <li><a href="cupom.html">Cupom</a></li>
+                <li><a href="fale_conosco.html">Contato</a></li>
+            </ul>
+
+            <div class="menu-icons">
+                <a href="favorito.html"><i class="fas fa-heart"></i></a>
+                <a href="carrinho.html"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+
+            <div class="btn-login">
+                <a href="login.html">Logar</a>
+                <a href="cadastro.html">Criar Conta</a>
+            </div>
+
+            <div class="perfil-menu">
+                <a href="perfil.html">
+                    <img src="image/batman.jpg" alt="Foto de perfil">
+                </a>
+            </div>
+            <div class="menu-icon">
+                <a href="#" onclick="showsidebar(); return false;">
+                    <img src="image/menu.svg" width="30" alt="Menu">
+                </a>
+            </div>
+
+        </nav>
+
+        <nav class="sidebar">
+
+            <ul>
+
+                <li>
+                    <a href="#" onclick="hidesidebar(); return false;">
+                        <img src="image/close.svg" width="25" alt="Fechar">
+                    </a>
+                </li>
+
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre_produto.html">Como Funciona</a></li>
+                <li><a href="cupom.html">Cupom</a></li>
+                <li><a href="fale_conosco.html">Contato</a></li>
+
+                <li><a href="favorito.html"><i class="fas fa-heart"></i> Favoritos</a></li>
+                <li><a href="carrinho.html"><i class="fas fa-shopping-cart"></i> Carrinho</a></li>
+
+                <li><a href="login.html">Logar</a></li>
+                <li><a href="cadastro.html">Criar Conta</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+  <section class="titulos">
+    <h1>FAVORITOS</h1>
+</section>
+
+<section class="grade-produtos">
+
+    <div class="item">
+        <div class="imagem-produto">
+            <img src="image/capacente-verde.png" alt="Capacete 1">
+            <button class="btn-favorito">
+                <i class="fa-solid fa-heart"></i>
+            </button>
+        </div>
+        <div class="detalhes">
+            <h3>Capacete Modelo 1</h3>
+            <p class="preco-quantidade"><span>R$ 1.000,00</span></p>
+            <a href="detalhes_produto.html" class="btn">Ver produto</a>
+        </div>
+    </div>
+
+    <div class="item">
+        <div class="imagem-produto">
+            <img src="image/capacente-azul.png" alt="Capacete 2">
+            <button class="btn-favorito">
+                <i class="fa-solid fa-heart"></i>
+            </button>
+        </div>
+        <div class="detalhes">
+            <h3>Capacete Modelo 1</h3>
+            <p class="preco-quantidade"><span>R$ 5.000,00</span></p>
+            <a href="detalhes_produto.html" class="btn">Ver produto</a>
+        </div>
+    </div>
+
+</section>
+
+     <footer>
+
+        <div class="rodape">
+            <h3>Seja bem-vindo à CaCode</h3>
+            <p>
+                Somos uma loja de capacetes para motociclistas, oferecendo produtos com foco na sua segurança.
+            </p>
+        </div>
+
+        <div class="contato">
+            <h4>Contato</h4>
+            <ul>
+                <li><a href="tel:+5511999999999">(11) 99999-9999</a></li>
+                <li><a href="mailto:contato@cacode.com">contato@cacode.com</a></li>
+            </ul>
+        </div>
+
+        <div class="institucional">
+            <h4>Institucional</h4>
+            <ul>
+                <li><a href="sobre_empressa.html">Sobre a Empresa</a></li>
+                <li><a href="objetivos_empresa.html">Objetivos da Empresa</a></li>
+            </ul>
+        </div>
+
+        <div class="ajuda">
+            <h4>Ajuda</h4>
+            <ul>
+                <li><a href="fale_conosco.html">Fale Conosco</a></li>
+                <li><a href="politica_privacidade.html">Política de Privacidade</a></li>
+                <li><a href="termos_produto.html">Termos do Produto</a></li>
+            </ul>
+        </div>
+
+        <div class="formas-pagamento">
+            <h4>Formas de pagamento</h4>
+
+            <div class="pagamentos">
+                <i class="fa-brands fa-cc-visa"></i>
+                <i class="fa-brands fa-cc-mastercard"></i>
+                <i class="fa-brands fa-cc-amex"></i>
+                <i class="fa-brands fa-cc-diners-club"></i>
+                <i class="fa-brands fa-pix"></i>
+            </div>
+        </div>
+
+    </footer>
+
+        <script src="javascript/script.js"></script>
+
+</body>
+
+</html>

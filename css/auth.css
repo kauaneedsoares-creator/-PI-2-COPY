@@ -1,0 +1,236 @@
+:root {
+    /* ===========================
+       TAMANHO DO CABEÇALHO
+    ============================== */
+    --altura-header: 150px;
+
+    /* ===========================
+       BOTÕES
+    ============================== */
+    --btn: #041f2e;
+    --btn-color: white;
+    --btn-hover: #00f7ff;
+    --btn-hover2: #00253d;
+    --btn-hover-color: #000000;
+
+    /* ===========================
+       CORES GERAIS
+    ============================== */
+    --cor-body: #191e2b;
+    --cor-menu-rodape: #000724;
+    --cart-produto: #020a38;
+    --cor-card: #05081a;
+
+    /* ===========================
+       CORES PRINCIPAIS
+    ============================== */
+    --cor-principal: #05d0df;
+    --cor-principal-hover: #48eaff;
+
+    /* ===========================
+       TEXTOS
+    ============================== */
+    --texto-menu: #ffffff;
+    --texto-sidebar: #000000;
+    --cor-texto: #ffffff;
+    --cor-texto-secundario: #b8bfd6;
+    --cor-texto-escuro: #070707;
+    --cor-letra: #00f7ffd3;
+
+    /* ===========================
+       SIDEBAR
+    ============================== */
+    --sidebar-bg: #ffffff33;
+
+    /* ===========================
+       BORDAS E SOMBRAS
+    ============================== */
+    --cor-botao: #101111;
+    --cor-borda: #05d0df40;
+    --cor-sombra: #05d0df14;
+    --cor-sombra-texto: #00ffff99;
+}
+
+/* ==========================
+   TELA LOGIN / CADASTRO
+   ESQUECI A SENHA
+========================== */
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+
+    background:
+        linear-gradient(rgba(5, 10, 25, .70), rgba(5, 10, 25, .70)),
+        url("../image/login.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Área central */
+
+.tela-login,
+.tela-cadastro,
+.tela-esqueceu {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =======================
+   TELAS DE LOGIN
+======================= */
+
+.tela-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Card */
+form {
+    background: rgba(5, 10, 25, 0.45);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 2px solid var(--cor-borda);
+    border-radius: 24px;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    width: 420px;
+    /* dá um tamanho mínimo consistente pro card */
+    max-width: 90vw;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, .4);
+}
+
+.login {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin: 1.5rem 0;
+    text-align: left;
+}
+
+.login label {
+    color: var(--cor-texto-secundario);
+    font-size: .9rem;
+}
+
+.login input {
+    width: 100%;
+    height: 45px;
+    color: var(--cor-texto-escuro);
+    background: #ffffff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    outline: none;
+    transition: .3s;
+}
+
+.login input:focus {
+    box-shadow: 0 0 0 2px var(--cor-principal);
+}
+
+.tela-login h1 {
+    text-align: center;
+    font-weight: bold;
+}
+
+.opcoes {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.esqueceu {
+    align-self: flex-end;
+    margin: 0 0 30px 0;
+    color: var(--cor-letra);
+    text-decoration: none;
+    font-size: .9rem;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.esqueceu:hover {
+    color: var(--cor-principal);
+}
+
+.entra {
+    text-decoration: none;
+    background: var(--cor-principal);
+    color: var(--cor-texto-escuro);
+    border: none;
+
+    border-radius: 12px;
+    margin: 5px;
+    padding: 18px;
+    align-self: center;
+    width: 100%;
+
+    text-align: center;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.entra:hover {
+     background: var(--btn-hover2);
+    color: var(--btn-hover);
+    border: 2px solid var(--btn-hover);
+}
+
+.criar-conta {
+    padding: 10px 20px;
+    margin-top: 20px;
+    color: var(--cor-letra);
+    align-self: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.criar-conta:hover {
+    color: var(--cor-principal);
+}
+.voltar {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    text-decoration: none;
+    color: var(--cor-letra);
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10;
+    transition: .3s;
+}
+
+.voltar:hover {
+    color: var(--cor-principal);
+}
+/* Responsivo */
+@media (max-width: 480px) {
+    form {
+        padding: 35px 25px;
+    }
+
+    body {
+        background-attachment: scroll;
+    }
+}

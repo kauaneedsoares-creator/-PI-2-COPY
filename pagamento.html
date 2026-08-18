@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CapCode</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+  <a href="endereco.html" class="voltar"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+
+  <section class="Finalizar_Pedido">
+    <h1>Finalizar Pedido</h1>
+
+    <div class="conteudo-pedido">
+
+      <div class="coluna-cobranca">
+        <h2>Forma de Pagamento</h2>
+
+        <form class="dados_pessoal">
+
+          <div class="opcao-pagamento">
+            <input type="radio" name="pagamento" id="cartao">
+            <label for="cartao">Cartão de Crédito</label>
+          </div>
+          <div class="opcao-pagamento">
+            <input type="radio" name="pagamento" id="pix">
+            <label for="pix">Pix</label>
+          </div>
+          <div class="opcao-pagamento">
+            <input type="radio" name="pagamento" id="boleto">
+            <label for="boleto">Boleto</label>
+          </div>
+
+          <p>
+            <label>Número do Cartão:</label><br>
+            <input type="text" placeholder="0000 0000 0000 0000">
+          </p>
+
+          <p>
+            <label>Validade:</label><br>
+            <input type="text" placeholder="MM/AA">
+          </p>
+
+          <p>
+            <label>CVV:</label><br>
+            <input type="text" placeholder="000">
+          </p>
+
+        </form>
+      </div>
+    </div>
+
+    <div class="finalizar">
+      <a href="resumo_pedido.html" class="btn-secundario">
+        Finalizar
+      </a>
+    </div>
+  </section>
+</body>
+
+</html>

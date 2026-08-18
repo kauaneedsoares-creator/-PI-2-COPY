@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        main {
+            flex: 1;
+        }
+    </style>
+</head>
+
+<body class="pagina-perfil">
+    <aside class="menu-perfil">
+
+        <div class="logo-oval">
+            <img src="https://i.pinimg.com/1200x/b5/e3/ef/b5e3efad6b5f671a64ddc99b33c8c553.jpg" alt="CapCode">
+        </div>
+
+        <nav class="perfil-links">
+            <a href="perfil.html" class="ativo">Início</a>
+            <a href="perfil_endereco.html">Endereço</a>
+            <a href="historico.html">Histórico</a>
+        </nav>
+        <div class="botao_sair">
+            <a href="index.html" class="btn-secundario">Sair</a>
+        </div>
+
+    </aside>
+
+    <main class="">
+        <form class="login">
+            <h3>Endereço</h3>
+            
+            <div class="campo">
+                <label for="rua">Rua</label>
+                <input type="text" id="rua" name="rua" required>
+            </div>
+
+            <div class="campo">
+                <label for="numero">Número</label>
+                <input type="text" id="numero" name="numero" required>
+            </div>
+
+            <div class="campo">
+                <label for="bairro">Bairro</label>
+                <input type="text" id="bairro" name="bairro" required>
+            </div>
+
+            <div class="campo">
+                <label for="cidade">Cidade</label>
+                <input type="text" id="cidade" name="cidade" required>
+            </div>
+
+            <div class="campo">
+                <label for="estado">Estado</label>
+                <input type="text" id="estado" name="estado" required>
+            </div>
+
+            <div class="campo">
+                <label for="cep">CEP</label>
+                <input type="text" id="cep" name="cep" required>
+            </div>
+
+            <div class="campo">
+                <label for="referencia">Referência</label>
+                <input type="text" id="referencia" name="referencia" required>
+            </div>
+
+            <button type="submit" class="btn-secundario">Salvar</button>
+        </form>
+    </main>
+
+</body>
+
+</html>
